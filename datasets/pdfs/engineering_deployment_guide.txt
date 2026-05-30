@@ -1,0 +1,140 @@
+ACME CORPORATION - ENGINEERING DEPLOYMENT GUIDE
+Department: Engineering
+Classification: Engineering Internal - Confidential
+Last Updated: March 10, 2024
+Version: 3.2
+Author: Michael Chen, VP Engineering
+
+TABLE OF CONTENTS
+1. Deployment Overview
+2. Infrastructure Architecture
+3. CI/CD Pipeline
+4. Deployment Procedures
+5. Rollback Procedures
+6. Monitoring & Alerting
+7. Incident Response
+
+CHAPTER 1: DEPLOYMENT OVERVIEW
+
+This guide outlines the standard deployment procedures for all ACME Corporation production services. All engineers must follow these procedures when deploying code to staging and production environments.
+
+Our infrastructure runs on AWS across two regions: us-east-1 (primary) and us-west-2 (secondary). We use Kubernetes (EKS) for container orchestration with an average of 150 pods across 12 microservices.
+
+CHAPTER 2: INFRASTRUCTURE ARCHITECTURE
+
+2.1 Core Services
+- api-gateway: Entry point for all API requests. Handles routing, rate limiting, and authentication. Runs 5 pods with 2 CPU / 4GB RAM each.
+- user-service: User management, profiles, and preferences. Runs 3 pods.
+- payment-service: Payment processing, billing, and invoicing. Runs 4 pods with PCI-DSS compliance.
+- auth-service: Authentication, SSO integration, and token management. Runs 3 pods.
+- notification-service: Email, push, and SMS notifications. Runs 3 pods.
+- search-service: Elasticsearch-powered search across all data. Runs 4 pods.
+- ml-pipeline: Machine learning model serving and inference. Runs 2 pods with GPU support.
+- cache-layer: Redis cluster for session management and caching.
+
+2.2 Data Stores
+- PostgreSQL: Primary relational database (RDS, Multi-AZ)
+- Elasticsearch: Full-text search (3-node cluster, 45GB index)
+- Redis: Caching and session store (6-node cluster)
+- S3: Object storage for documents and media
+
+2.3 Networking
+- CloudFront CDN for static assets
+- Application Load Balancer per service
+- VPC with private subnets for databases
+- VPN for developer access
+
+CHAPTER 3: CI/CD PIPELINE
+
+3.1 Pipeline Stages
+1. Code Push → GitHub (feature branch)
+2. Automated Tests → GitHub Actions
+3. Code Review → Minimum 2 approvals
+4. Merge to main → Trigger build
+5. Docker Build → ECR push
+6. Staging Deploy → Automated
+7. Staging Tests → Integration + E2E
+8. Production Deploy → Manual approval required
+9. Health Checks → Automated verification
+10. Monitoring → 30-minute watch period
+
+3.2 Branch Strategy
+- main: Production-ready code
+- develop: Integration branch
+- feature/*: Feature branches
+- hotfix/*: Emergency fixes (can bypass staging)
+
+3.3 Pre-Deployment Checklist
+Before every production deployment:
+- [ ] All CI tests passing
+- [ ] Code review approved (2+ reviewers)
+- [ ] Staging deployment successful
+- [ ] E2E tests passing on staging
+- [ ] Database migrations tested
+- [ ] Environment variables verified
+- [ ] Rollback plan documented
+- [ ] On-call engineer notified
+
+CHAPTER 4: DEPLOYMENT PROCEDURES
+
+4.1 Standard Deployment
+Rolling updates with zero downtime. Kubernetes manages pod replacement with readiness and liveness probes.
+
+4.2 Database Migrations
+- Always backward-compatible (no breaking schema changes)
+- Run migrations before code deployment
+- Use expand-contract pattern for column changes
+- Maximum migration execution time: 5 minutes
+
+4.3 Feature Flags
+Use LaunchDarkly for feature flag management. All new features must be behind feature flags for the first 2 weeks in production.
+
+CHAPTER 5: ROLLBACK PROCEDURES
+
+5.1 Automatic Rollback
+Kubernetes will automatically roll back if:
+- Health check fails for 3 consecutive checks
+- Pod enters CrashLoopBackOff state
+- Readiness probe fails for 60 seconds
+
+5.2 Manual Rollback
+Engineers can trigger manual rollback via: kubectl rollout undo deployment/<service-name>
+Always notify the #deployments Slack channel before and after rollback.
+
+CHAPTER 6: MONITORING & ALERTING
+
+6.1 Monitoring Stack
+- Datadog: Infrastructure and APM monitoring
+- PagerDuty: Incident alerting and on-call rotation
+- Grafana: Custom dashboards
+- ELK Stack: Centralized logging
+
+6.2 Alert Severity Levels
+- P1 (Critical): Service down, data loss risk. Response: 5 minutes.
+- P2 (High): Degraded performance, partial outage. Response: 15 minutes.
+- P3 (Medium): Non-critical issues, warnings. Response: 1 hour.
+- P4 (Low): Informational, optimization opportunities. Response: Next business day.
+
+6.3 Key Metrics
+- API response time: Target < 200ms (p95)
+- Error rate: Target < 1%
+- Uptime: Target 99.95%
+- Deployment frequency: Target 5+ per week
+- Mean time to recovery: Target < 30 minutes
+
+CHAPTER 7: INCIDENT RESPONSE
+
+7.1 Incident Commander
+The on-call SRE lead acts as incident commander for P1/P2 incidents. They coordinate response, communication, and resolution.
+
+7.2 Post-Mortem
+All P1 and P2 incidents require a post-mortem document within 48 hours. Post-mortems are blameless and focus on systemic improvements.
+
+7.3 Communication
+- P1: Slack #incidents + PagerDuty + Status page update
+- P2: Slack #incidents + PagerDuty
+- P3: Slack #engineering-alerts
+- P4: Jira ticket
+
+---
+This document is the property of ACME Corporation Engineering Department. Distribution outside the organization is prohibited.

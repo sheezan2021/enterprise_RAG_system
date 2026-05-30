@@ -1,0 +1,21 @@
+invoice_id,vendor_name,department,amount,currency,invoice_date,due_date,status,category,approved_by,payment_method
+INV-2024-001,CloudServe Inc.,Engineering,45200.00,USD,2024-01-15,2024-02-15,Paid,Cloud Infrastructure,Michael Chen,Wire Transfer
+INV-2024-002,OfficeMax Solutions,HR,3450.00,USD,2024-01-20,2024-02-20,Paid,Office Supplies,Sarah Johnson,Credit Card
+INV-2024-003,SecureNet Corp,Engineering,28750.00,USD,2024-02-01,2024-03-01,Paid,Security Services,Michael Chen,Wire Transfer
+INV-2024-004,TalentBridge LLC,HR,15000.00,USD,2024-02-10,2024-03-10,Paid,Recruiting Services,Sarah Johnson,ACH
+INV-2024-005,DataCenter Pro,Engineering,67800.00,USD,2024-02-15,2024-03-15,Paid,Infrastructure,Michael Chen,Wire Transfer
+INV-2024-006,Deloitte Advisory,Compliance,42000.00,USD,2024-03-01,2024-04-01,Paid,Audit Services,Robert Garcia,Wire Transfer
+INV-2024-007,AWS Services,Engineering,89350.00,USD,2024-03-10,2024-04-10,Paid,Cloud Computing,Michael Chen,Auto-Debit
+INV-2024-008,Legal Eagles LLP,Compliance,18500.00,USD,2024-03-15,2024-04-15,Paid,Legal Consultation,Robert Garcia,Wire Transfer
+INV-2024-009,MarketPulse Analytics,Finance,12600.00,USD,2024-04-01,2024-05-01,Paid,Market Research,Emily Rodriguez,ACH
+INV-2024-010,CloudServe Inc.,Engineering,47800.00,USD,2024-04-05,2024-05-05,Paid,Cloud Infrastructure,Michael Chen,Wire Transfer
+INV-2024-011,BenefitsPlus Corp,HR,22400.00,USD,2024-04-12,2024-05-12,Paid,Employee Benefits,Sarah Johnson,ACH
+INV-2024-012,CyberShield Inc.,Engineering,35200.00,USD,2024-04-20,2024-05-20,Pending,Cybersecurity,Michael Chen,Wire Transfer
+INV-2024-013,PwC Advisory,Compliance,55000.00,USD,2024-05-01,2024-06-01,Pending,Compliance Audit,Robert Garcia,Wire Transfer
+INV-2024-014,GitHub Enterprise,Engineering,18900.00,USD,2024-05-05,2024-06-05,Pending,Developer Tools,Michael Chen,Credit Card
+INV-2024-015,TrainingHub Inc.,HR,8750.00,USD,2024-05-10,2024-06-10,Pending,Training & Development,Sarah Johnson,ACH
+INV-2024-016,Bloomberg Terminal,Finance,24000.00,USD,2024-05-15,2024-06-15,Overdue,Financial Data,Emily Rodriguez,Wire Transfer
+INV-2024-017,Snowflake Computing,Engineering,52400.00,USD,2024-05-18,2024-06-18,Pending,Data Warehouse,Michael Chen,Auto-Debit
+INV-2024-018,KPMG Consulting,Finance,38000.00,USD,2024-05-22,2024-06-22,Pending,Tax Advisory,Emily Rodriguez,Wire Transfer
+INV-2024-019,Jira Software,Engineering,7200.00,USD,2024-06-01,2024-07-01,Pending,Project Management,Michael Chen,Credit Card
+INV-2024-020,InsureCo Group,HR,31500.00,USD,2024-06-05,2024-07-05,Pending,Health Insurance,Sarah Johnson,ACH

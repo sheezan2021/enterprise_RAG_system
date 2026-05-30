@@ -1,0 +1,21 @@
+employee_id,first_name,last_name,department,position,base_salary,bonus,total_compensation,pay_frequency,currency,effective_date
+EMP001,Sarah,Johnson,HR,HR Director,145000,21750,166750,Monthly,USD,2024-01-01
+EMP002,Michael,Chen,Engineering,VP Engineering,195000,39000,234000,Monthly,USD,2024-01-01
+EMP003,Emily,Rodriguez,Finance,CFO,210000,52500,262500,Monthly,USD,2024-01-01
+EMP004,James,Wilson,Engineering,Senior DevOps Engineer,155000,23250,178250,Monthly,USD,2024-01-01
+EMP005,Priya,Patel,HR,HR Specialist,82000,8200,90200,Monthly,USD,2024-01-01
+EMP006,David,Kim,Finance,Financial Analyst,95000,14250,109250,Monthly,USD,2024-01-01
+EMP007,Lisa,Thompson,Engineering,Backend Developer,135000,20250,155250,Monthly,USD,2024-01-01
+EMP008,Robert,Garcia,Compliance,Compliance Officer,120000,18000,138000,Monthly,USD,2024-01-01
+EMP009,Amanda,Wright,Engineering,Frontend Developer,130000,19500,149500,Monthly,USD,2024-01-01
+EMP010,Daniel,Martinez,Finance,Accounts Payable,72000,7200,79200,Monthly,USD,2024-01-01
+EMP011,Jennifer,Lee,HR,Recruiter,78000,7800,85800,Monthly,USD,2024-01-01
+EMP012,Kevin,Brown,Engineering,SRE Lead,160000,32000,192000,Monthly,USD,2024-01-01
+EMP013,Maria,Santos,Compliance,Audit Analyst,88000,8800,96800,Monthly,USD,2024-01-01
+EMP014,Thomas,Anderson,Engineering,ML Engineer,165000,33000,198000,Monthly,USD,2024-01-01
+EMP015,Rachel,Davis,Finance,Revenue Analyst,92000,13800,105800,Monthly,USD,2024-01-01
+EMP016,Alex,Nguyen,Engineering,Platform Engineer,140000,21000,161000,Monthly,USD,2024-01-01
+EMP017,Catherine,Hall,HR,Benefits Coordinator,75000,7500,82500,Monthly,USD,2024-01-01
+EMP018,Brian,Taylor,Compliance,Risk Analyst,85000,8500,93500,Monthly,USD,2024-01-01
+EMP019,Sophia,Clark,Engineering,QA Lead,125000,18750,143750,Monthly,USD,2024-01-01
+EMP020,Marcus,White,Finance,Treasury Manager,138000,27600,165600,Monthly,USD,2024-01-01

@@ -1,0 +1,21 @@
+employee_id,first_name,last_name,email,department,position,hire_date,status,manager_id,location
+EMP001,Sarah,Johnson,sarah.johnson@acmecorp.com,HR,HR Director,2019-03-15,Active,,New York
+EMP002,Michael,Chen,michael.chen@acmecorp.com,Engineering,VP Engineering,2018-07-01,Active,,San Francisco
+EMP003,Emily,Rodriguez,emily.rodriguez@acmecorp.com,Finance,CFO,2017-11-20,Active,,New York
+EMP004,James,Wilson,james.wilson@acmecorp.com,Engineering,Senior DevOps Engineer,2020-01-10,Active,EMP002,San Francisco
+EMP005,Priya,Patel,priya.patel@acmecorp.com,HR,HR Specialist,2021-06-01,Active,EMP001,New York
+EMP006,David,Kim,david.kim@acmecorp.com,Finance,Financial Analyst,2021-09-15,Active,EMP003,New York
+EMP007,Lisa,Thompson,lisa.thompson@acmecorp.com,Engineering,Backend Developer,2022-02-14,Active,EMP002,San Francisco
+EMP008,Robert,Garcia,robert.garcia@acmecorp.com,Compliance,Compliance Officer,2020-05-20,Active,,Chicago
+EMP009,Amanda,Wright,amanda.wright@acmecorp.com,Engineering,Frontend Developer,2022-08-01,Active,EMP002,San Francisco
+EMP010,Daniel,Martinez,daniel.martinez@acmecorp.com,Finance,Accounts Payable,2023-01-09,Active,EMP003,New York
+EMP011,Jennifer,Lee,jennifer.lee@acmecorp.com,HR,Recruiter,2023-03-15,Active,EMP001,New York
+EMP012,Kevin,Brown,kevin.brown@acmecorp.com,Engineering,SRE Lead,2019-11-01,Active,EMP002,San Francisco
+EMP013,Maria,Santos,maria.santos@acmecorp.com,Compliance,Audit Analyst,2022-04-10,Active,EMP008,Chicago
+EMP014,Thomas,Anderson,thomas.anderson@acmecorp.com,Engineering,ML Engineer,2021-07-22,Active,EMP002,San Francisco
+EMP015,Rachel,Davis,rachel.davis@acmecorp.com,Finance,Revenue Analyst,2022-11-30,Active,EMP003,New York
+EMP016,Alex,Nguyen,alex.nguyen@acmecorp.com,Engineering,Platform Engineer,2023-05-01,Active,EMP002,San Francisco
+EMP017,Catherine,Hall,catherine.hall@acmecorp.com,HR,Benefits Coordinator,2020-09-14,Active,EMP001,New York
+EMP018,Brian,Taylor,brian.taylor@acmecorp.com,Compliance,Risk Analyst,2023-02-28,Active,EMP008,Chicago
+EMP019,Sophia,Clark,sophia.clark@acmecorp.com,Engineering,QA Lead,2021-04-05,Active,EMP002,San Francisco
+EMP020,Marcus,White,marcus.white@acmecorp.com,Finance,Treasury Manager,2019-08-12,Active,EMP003,New York

@@ -1,0 +1,89 @@
+ACME CORPORATION - Q2 2024 FINANCIAL REPORT
+Department: Finance
+Classification: Finance Internal - Confidential
+Period: April 1 - June 30, 2024
+Prepared by: Emily Rodriguez, CFO
+
+EXECUTIVE SUMMARY
+
+ACME Corporation delivered strong financial performance in Q2 2024, with total revenue of $12.8 million, representing a 15% year-over-year increase. Operating expenses were well-managed at $9.2 million, resulting in an operating margin of 28.1%. Net income reached $2.9 million, up from $2.1 million in Q2 2023.
+
+REVENUE BREAKDOWN
+
+Product Revenue: $8.4M (66% of total)
+- Enterprise Licenses: $5.2M
+- SaaS Subscriptions: $2.8M
+- Professional Services: $0.4M
+
+Service Revenue: $4.4M (34% of total)
+- Consulting: $2.1M
+- Support & Maintenance: $1.5M
+- Training: $0.8M
+
+OPERATING EXPENSES
+
+Total OpEx: $9.2M
+- Engineering: $3.8M (41%)
+  - Cloud Infrastructure (AWS): $1.2M
+  - Engineering Salaries: $2.1M
+  - Tools & Licenses: $0.5M
+- Sales & Marketing: $2.4M (26%)
+- General & Administrative: $1.8M (20%)
+- Research & Development: $1.2M (13%)
+
+DEPARTMENT BUDGET ANALYSIS
+
+Engineering Department:
+- Budget: $4.0M | Actual: $3.8M | Variance: -$0.2M (5% under budget)
+- Key investments: Kubernetes migration, ML pipeline infrastructure
+- Notable vendor payments: AWS ($1.2M), GitHub Enterprise ($18.9K), Snowflake ($52.4K)
+
+HR Department:
+- Budget: $1.5M | Actual: $1.4M | Variance: -$0.1M (7% under budget)
+- Headcount: 20 employees (4 new hires in Q2)
+- Benefits costs: $580K
+- Recruiting costs: $15K (TalentBridge LLC)
+
+Finance Department:
+- Budget: $0.8M | Actual: $0.7M | Variance: -$0.1M (12% under budget)
+- Key subscriptions: Bloomberg Terminal ($24K), market research ($12.6K)
+
+Compliance Department:
+- Budget: $0.6M | Actual: $0.65M | Variance: +$0.05M (8% over budget)
+- Audit services: Deloitte ($42K), PwC ($55K)
+- Legal consultation: $18.5K
+- Over-budget due to additional regulatory audit requirements
+
+ACCOUNTS RECEIVABLE
+- Total AR: $3.2M
+- Current (0-30 days): $1.8M
+- 31-60 days: $0.9M
+- 61-90 days: $0.4M
+- 90+ days: $0.1M
+- DSO (Days Sales Outstanding): 42 days
+
+ACCOUNTS PAYABLE
+- Total AP: $1.6M
+- 20 active invoices
+- Overdue: 1 invoice (Bloomberg Terminal - $24K)
+- DPO (Days Payable Outstanding): 35 days
+
+CASH FLOW
+- Operating Cash Flow: $3.1M
+- Capital Expenditures: -$0.8M
+- Free Cash Flow: $2.3M
+- Cash & Equivalents (end of Q2): $8.5M
+
+KEY FINANCIAL METRICS
+- Gross Margin: 72%
+- Operating Margin: 28.1%
+- Net Margin: 22.7%
+- Revenue Growth (YoY): 15%
+- Customer Retention Rate: 94%
+- Annual Recurring Revenue (ARR): $33.6M
+
+OUTLOOK FOR Q3 2024
+Management expects continued growth with projected revenue of $13.5-14.0M in Q3. Key initiatives include expansion of the SaaS platform, new enterprise client acquisitions, and infrastructure optimization to reduce cloud costs by 10%.
+
+---
+This report is confidential property of ACME Corporation Finance Department.
